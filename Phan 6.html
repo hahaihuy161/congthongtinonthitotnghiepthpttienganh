@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Trang chủ - Ôn thi Tốt nghiệp THPT Quốc gia</title>
+</head>
+<body>
+
+    <!-- Phần đầu trang & Thanh điều hướng (Bài 8 & Bài 10) -->
+    <h1><b>CỔNG THÔNG TIN ÔN THI TỐT NGHIỆP THPT QUỐC GIA</b></h1>
+    <p><i>Hệ thống tổng hợp kiến thức trọng tâm và đề thi tham khảo môn Tiếng Anh 12</i></p>
+    <hr>
+    
+    <p>
+        <b>Danh mục chính:</b> 
+        <a href="phần 1.html">Trang chủ</a> |
+		<a href="Phan 2.html">Giới thiệu tổng quát</a> |
+		<a href="Phần 3.html">Từ vựng 10 Unit</a> | 
+        <a href="Phần 4.html">Ngữ pháp & Chiến thuật</a> | 
+        <a href="Phần 5.html">Đề thi tham khảo 2025</a> | 
+        <a href="Phần 6.html">Liên hệ & Góp ý</a>
+    </p>
+    <hr>
+    <h1>LIÊN HỆ & GÓP Ý VỚI NHÓM</h1>
+    <p>Vui lòng điền đầy đủ thông tin vào biểu mẫu dưới đây để gửi câu hỏi hoặc đóng góp ý kiến cho nhóm chúng tôi.</p>
+
+    <!-- Biểu mẫu thu thập thông tin người dùng (Bài 12) -->
+    <form action="#" method="post">
+        <fieldset>
+            <legend><b>Thông tin người gửi</b></legend>
+
+            <!-- Input dạng text -->
+            <p>
+                <label for="hoten">Họ và tên (*):</label><br>
+                <input type="text" id="hoten" name="hoten" placeholder="Nhập họ và tên của bạn" required size="40">
+            </p>
+
+            <!-- Input dạng email -->
+            <p>
+                <label for="email">Địa chỉ Email (*):</label><br>
+                <input type="email" id="email" name="email" placeholder="vidu@gmail.com" required size="40">
+            </p>
+
+            <!-- Input dạng tel (Số điện thoại) -->
+            <p>
+                <label for="sdt">Số điện thoại:</label><br>
+                <input type="tel" id="sdt" name="sdt" placeholder="09xxxxxxxx" size="40">
+            </p>
+
+            <!-- Input dạng radio (Chọn 1 đáp án) -->
+            <p>
+                Giới tính:<br>
+                <input type="radio" id="nam" name="gioitinh" value="Nam" checked>
+                <label for="nam">Nam</label>
+                <input type="radio" id="nu" name="gioitinh" value="Nu">
+                <label for="nu">Nữ</label>
+                <input type="radio" id="khac" name="gioitinh" value="Khac">
+                <label for="khac">Khác</label>
+            </p>
+
+            <!-- Input dạng checkbox (Chọn nhiều đáp án) -->
+            <p>
+                Bạn biết đến nhóm qua kênh nào?<br>
+                <input type="checkbox" id="fb" name="kenh" value="Facebook">
+                <label for="fb">Facebook</label><br>
+                <input type="checkbox" id="yt" name="kenh" value="YouTube">
+                <label for="yt">YouTube</label><br>
+                <input type="checkbox" id="banbe" name="kenh" value="BanBe">
+                <label for="banbe">Bạn bè giới thiệu</label>
+            </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Nội dung góp ý</b></legend>
+
+            <!-- Thẻ select (Danh sách thả xuống) -->
+            <p>
+                <label for="chude">Chủ đề cần liên hệ:</label><br>
+                <select id="chude" name="chude">
+                    <option value="gopy">Đóng góp ý kiến xây dựng</option>
+                    <option value="hoptac">Đăng ký tham gia / Hợp tác</option>
+                    <option value="hotro">Hỗ trợ kỹ thuật / Giải đáp</option>
+                    <option value="khac">Vấn đề khác</option>
+                </select>
+            </p>
+
+            <!-- Input dạng file (Đính kèm tệp nếu có) -->
+            <p>
+                <label for="tep">Đính kèm hình ảnh/tài liệu minh họa (nếu có):</label><br>
+                <input type="file" id="tep" name="tep">
+            </p>
+
+            <!-- Thẻ textarea (Vùng nhập văn bản nhiều dòng) -->
+            <p>
+                <label for="noidung">Nội dung chi tiết (*):</label><br>
+                <textarea id="noidung" name="noidung" rows="6" cols="50" placeholder="Nhập nội dung tin nhắn hoặc góp ý của bạn tại đây..." required></textarea>
+            </p>
+
+            <!-- Thẻ button (Nút gửi và nút làm lại) -->
+            <p>
+                <button type="submit">Gửi thông tin</button>
+                <button type="reset">Nhập lại từ đầu</button>
+            </p>
+        </fieldset>
+    </form>
+<!-- Phần chân trang -->
+    <p><i>Bản quyền thuộc về Nhóm thực hiện dự án Website Ôn thi THPT Quốc gia - Lớp 12.</i></p>
+</body>
+</html>
